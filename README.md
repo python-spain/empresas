@@ -178,6 +178,14 @@ El listado tiene una licencia [Creative Commons 0](LICENSE).
 * Red de distribución de contenido, la primera 100% española. Servicios de entrega de contenido web, multimedia, y transcoding.
 * *python-friendliness*: :snake: :snake: :snake:
 
+#### [ERPlora](https://erplora.com/es/)
+
+* Madrid - support@erplora.com
+* [GitHub](https://github.com/ERPlora)
+* [Twitter](https://x.com/erplora)
+* ERP en la nube con TPV, facturación VeriFactu y agenda de citas para bares, restaurantes, peluquerías y comercios. La plataforma está hecha en Python con Django y django-ninja.
+* *python-friendliness*: :snake: :snake:
+
 #### [GNUites](http://gnuites.cat/)
 
 * Antic Camí Ral 17, AD500 Andorra la Vella, Principat d'Andorra - +376 647 007 - info@gnuites.cat
